@@ -1,0 +1,18 @@
+[Unit]
+Description=Telegram RTMP radio (%i)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=exec
+User=radio
+Group=radio
+WorkingDirectory=/opt/telegram-radio-player
+ExecStart=/opt/telegram-radio-player/.venv/bin/python /opt/telegram-radio-player/rtmp_radio.py --station %i --start
+Restart=on-failure
+RestartSec=15s
+TimeoutStopSec=15s
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

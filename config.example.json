@@ -1,0 +1,9 @@
+{
+  "api_id": null,
+  "api_hash": null,
+  "chat_id": null,
+  "music_dir": "music",
+  "session_name": "mix",
+  "cover": "cover.png",
+  "direct_streams": {}
+}

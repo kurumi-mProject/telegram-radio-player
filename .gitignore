@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env*
+config.json
+sessions/
+*.session*
+.radio_state.lock
+radio_state.json*
+radio_durations.json*
+radio_licenses.json*
+.rtmp-cover-*
+music/
+cover.png
+*.log
